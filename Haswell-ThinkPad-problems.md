@@ -187,7 +187,7 @@ Devices known to be affected: T540p, T440p, W540p (partially)
 I haven't looked into these and do not agree with all of them, but these are some other complaints:
 
 * No more clamshell design.
-* No more ExpressCard slow.
+* No more ExpressCard slot.
 * No more ThinkLight.
 * Keyboard backlight is leaking.
 * UltraBay is no longer hotpluggable.
