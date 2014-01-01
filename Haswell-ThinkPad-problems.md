@@ -2,7 +2,7 @@ This page is supposed to be a comprehensive up-to-date overview of the many diff
 
 ### Power supply problem / docking station monitor disconnect bug
 
-Devices known to be affected: T540p, T440p, W540p, probably all other Haswell models with quad-core CPU
+Devices known to be affected: T540p, T440p, W540p, probably all other Haswell models with quad-core CPU and docking connector
 
 There are many reports of devices and monitors randomly disconnecting/reconnecting using a docking station, brightness periodically changing due to power supply disconnects and error messages being displayed by the Lenovo Energy manager ("Lenovo Energy Manager has found a problem with your power supply and has activated the Airplane mode" or similar). I experienced the problem with my own device as well (T440p).
 
