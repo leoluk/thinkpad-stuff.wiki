@@ -110,6 +110,8 @@ Disabling/enabling the dedicated graphics using bbswitch/Bumblebee on a T440p wi
 
 ### Linux docking station display freeze
 
+Devices known to be affected: all Haswell ThinkPad with a docking connector
+
 In many cases, attaching an external monitor to a docking station freezes the Xorg server until the laptop is undocked. This seems to be a timing-related problem. It's not entirely clear to me whether this is a bug in the kernel driver or the hardware. There's a working (but highly experimental) kernel patch which seems to resolve the issue in most cases.
 
 * https://bugs.freedesktop.org/show_bug.cgi?id=71267
