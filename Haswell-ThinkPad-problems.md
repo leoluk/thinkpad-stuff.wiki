@@ -104,7 +104,7 @@ Disabling/enabling the dedicated graphics using bbswitch/Bumblebee on a T440p wi
 
 Apparently, older BIOS revisions are not affected, so don't update for now!
 
-* [github.com – Memory/data corruption / crash on Lenovo T440p (GT 730M)](https://github.com/Bumblebee-Project/bbswitch/issues/78)
+* [github.com – Memory/data corruption / crash on Lenovo T440p (GT 730M)](https://github.com/Bumblebee-Project/bbswitch/issues/78) (my own bug report with some additional research)
 * [bbs.archlinux.org – T440p 20AWS02A00 and (Arch)Linux compatibility](https://bbs.archlinux.org/viewtopic.php?id=172526 (scroll down))
 
 ### Linux docking station display freeze
