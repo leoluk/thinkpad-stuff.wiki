@@ -57,7 +57,7 @@ There are many reports of disc
 
 Devices known to be affected
 
-## Minor problems
+## Minor problems / annoyances
 
 These aren't really problems/bugs as these are deliberate design decisions by Lenovo, but I think they are still worth mentioning.
 
@@ -65,15 +65,19 @@ These aren't really problems/bugs as these are deliberate design decisions by Le
 
 Devices known to be affected: T440p, T540p, probably any other device with a GT730M
 
-### ClickPad/TrackPoint
+### ClickPad/TrackPoint usability
 
 Devices known to be affected: all
 
-I like the new touchpad, but many, many people are complaining about it (loud noise when pressing it down, huge manufacturing tolerances, integrated trackpoint buttons hard to reach, ...) so I'm going to mention it here.
+I actually like the new touchpad, but many, many people are complaining about it (loud noise when pressing it down, huge manufacturing tolerances, integrated trackpoint buttons hard to reach, ...) so I'm going to mention it here.
 
-One particular problem which I experienced as well is the inability of the Windows driver to recognize a single middle mouse click (only scrolling works). None of the suggested fixes seems to work, but 
+One particular problem which I experienced as well is the inability of the Windows driver to recognize a single middle mouse button click (only scrolling works). None of the suggested fixes seems to work, but this might be fixed with a driver update in the future.
 
 There is only preliminary support for the trackpoint buttons on Linux, but this is going to get better.
+
+### UltraBay
+
+Many 
 
 ### 3k screen scaling / slow scrolling
 
