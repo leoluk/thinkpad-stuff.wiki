@@ -1,16 +1,16 @@
 This page is supposed to be a comprehensive up-to-date overview of the many different problems with new Haswell ThinkPad series (??40). I try to be as accurate as possible, but I can't promise that all details are correct. Feel free to add additional information or correct mistakes! If you want to leave a comment, just open a new issue in the issue tracker. Most problems probably affect more devices than indicated below, there's just not enough data.
 
-### Power supply problem / docking station monitor disconnection bug
+### Power supply problem / docking station monitor disconnect bug
 
 Devices known to be affected: T540p, T440p, W540p, probably all other Haswell models with quad-core CPU
 
-There are many reports of devices and monitors randomly disconnecting/reconnecting using a docking station, brightness randomly switching due to power supply disconnection and error messages being displayed by the Lenovo Energy manager ("Lenovo Energy Manager has found a problem with your power supply and has activated the Airplane mode" or similar). I experienced the problem with my own device as well (T440p).
+There are many reports of devices and monitors randomly disconnecting/reconnecting using a docking station, brightness periodically changing due to power supply disconnects and error messages being displayed by the Lenovo Energy manager ("Lenovo Energy Manager has found a problem with your power supply and has activated the Airplane mode" or similar). I experienced the problem with my own device as well (T440p).
 
-One user reports that the problem only occurs while USB devices are attached to the docking station. Another user has solved the issue by using a 170W power supply. Some users are reporting that they can reproduce the issue by wiggling the connector, other's couldn't reproduce it that way. Some users report that installing the power management driver gtku07ww solves the problems, for others it doesn't help.
+The cause of the problem is unknown, and there are conflicting statements on how to fix it. One user reports that the problem only occurs while USB devices are attached to the docking station. Another user has solved the issue by using a 170W power supply. Some users are reporting that they can reproduce the issue by wiggling the connector, other's couldn't reproduce it that way. There are reports that installing the power management driver gtku07ww solves the problems, for others it doesn't help.
 
-I actually haven't seen any reports of unaffected devices.
+I haven't seen any reports of unaffected devices.
 
-Interestingly, the problem does not seem to occur using Linux.
+Interestingly, the problem does not seem to occur using Linux (but more testing is required – maybe it's just less noticeable).
 
 More information: (some forum threads are in German)
 
@@ -33,9 +33,9 @@ In some cases, it even happens without docking station (I assume this is a unrel
 
 Devices known to be affected: T440p
 
-There are many reports of rattling noises with the T440p. Not all devices are affected, but replacing the fan did not always fix the problem. Devices without Nvidia graphics card seem to be affected more often. Applying pressure to the case just above the F3 button makes the noise disappear in some cases. 
+There are many reports of rattling noises with the T440p. Not all devices are affected, but replacing the fan did not always fix the problem. Devices without Nvidia graphics card seem to be affected more often. Applying pressure to the case just above the F3-F5 buttons makes the noise disappear in some cases. 
 
-The fan noise on the lowest level is still annoyingly loud on "good" devices. On my device, there was an annoying, high-pitched tone in addition to the normal air stream sound. The fan kicks in very often, at least on my quad-core device (which would be okay if the noise wasn't so annoying – it's a quad core CPU, after all). The RPM setting for level 1 is rather high (2480 RPM according to multiple users), and might be lowered in a future BIOS update, which might alleviate part of the problem (at least for low CPU loads).
+The fan noise on the lowest level is still annoyingly loud on "good" devices. On my device, there was an annoying, high-pitched tone in addition to the normal air stream sound. The fan kicks in very often, at least on my quad-core device (it's a quad core CPU, after all, and it would be okay if the noise wasn't so annoying). The RPM setting for level 1 is rather high (2480 RPM), and might be lowered in a future BIOS update, which might alleviate part of the problem (at least for low CPU loads).
 
 The T540p is not affected by either problem and produces much less noise (it has a larger fan and heatsink assembly).
 
@@ -51,18 +51,17 @@ The T540p is not affected by either problem and produces much less noise (it has
 
 Devices known to be affected: at least T440p and T540p, probably all models with IPS screen
 
-The problem is probably caused by manufacturing tolerances which result in pressure to the screen edges. The backlight bleeding is only visible on dark backgrounds and is more prominent with a bright backlight setting, which is why the problem seems to disappear after a OS is loaded. In my experience, it is still clearly visible after booting on a very dark screen, but is only a minor issue.
+The problem is probably caused by manufacturing tolerances which result in pressure to the screen edges. The backlight bleeding is only visible on dark backgrounds and is more prominent with a bright backlight setting, which is why the problem seems to disappear after a OS is loaded. In my experience, it is still clearly visible after booting on a very dark screen, but is only a minor issue. The problem is much worse on some devices than on others.
 
  * http://forum.notebookreview.com/lenovo/737159-t440p-first-impressions-8.html#post9449534 (many other related comments in the same thread)
-
 
 ### Random bluescreens on Windows
 
 Devices known to be affected: T440p, T540p
 
-There are some reports of bluescreens or crashes while installing drivers, sometimes even randomly. The error message is always `DRIVER_POWER_STATE_FAILURE`.
+There are some reports of bluescreens or crashes while installing drivers, or sometimes even randomly. The error message is always `DRIVER_POWER_STATE_FAILURE`.
 
-It happened to me while installing the Intel chipset driver on Windows 8.1 and it could be reliably triggered by running the Samsung Magician software. On Windows 7, it happened randomly. The error message was always the same. I unfortunately had no time yet to analyze the crash dumps.
+It happened to me while installing the Intel chipset driver on Windows 8.1 and it can be reliably triggered by running the Samsung Magician software. On Windows 7, it happened a few times without an obvious cause. The error message was always the same. I unfortunately had no time yet to analyze the crash dumps.
 
 * https://forums.lenovo.com/t5/T400-T500-and-newer-T-series/Driver-Power-State-Failure-Win-8-doesn-t-boot-after-using-system/m-p/1372409
 * http://thinkpad-forum.de/threads/169156-Hilfe-bei-WIN-8-Instalation-gesucht-Helligkeit-und-Netzwek-gehen-nicht
@@ -77,13 +76,12 @@ There is one report of performance problems with the Intel AC7260 wireless card 
 * http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440P-WiFi-issue/td-p/1365179
  
  
-Some configurations have a Realtek RTL8192EE wireless chip instead, which is not supported on Linux yet. There are some complaints by users who did not know this:
+Some configurations have a Realtek RTL8192EE wireless chip instead, which is not supported on Linux (yet?). There are some complaints by users who did not know this, example:
 
 * http://askubuntu.com/questions/376732/thinkpad-t440p-wireless-network-controller
 * https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1239578 (obligatory Ubuntu hardware support bug report)
 
 This is not Lenovo's fault, I'm just including it here for the sake of completeness.
-
 
 ## Linux compatibility
 
@@ -143,7 +141,6 @@ These are going to be resolved sooner or later.
  * `tp_smapi` no longer working (battery charging control)
  * backlight hotkeys not working as expected, can be fixed by adding `acpi_osi="!Windows 2012"` to the boot parameters
  
-
 ## Minor problems / annoyances
 
 These aren't really problems/bugs as these are deliberate design decisions by Lenovo, but I think they are still worth mentioning.
