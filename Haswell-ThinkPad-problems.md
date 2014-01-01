@@ -35,7 +35,7 @@ Devices known to be affected: T440p
 
 There are many reports of rattling noises with the T440p. Not all devices are affected, but replacing the fan did not always fix the problem. Devices without Nvidia graphics card seem to be affected more often. Applying pressure to the case just above the F3 button makes the noise disappear in some cases. 
 
-The fan noise on the lowest level is still annoyingly loud on "good" devices. On my device, there was an annoying, high-pitched tone in addition to the normal air stream sound. The fan kicks in very often, at least on my quad-core device (which would be okay if the noise wasn't so annoying – it's a quad core CPU, after all). The RPM setting for level 1 is rather high (??? RPM according to multiple users), and might be lowered in a future BIOS update, which might alleviate part of the problem (at least for low CPU loads).
+The fan noise on the lowest level is still annoyingly loud on "good" devices. On my device, there was an annoying, high-pitched tone in addition to the normal air stream sound. The fan kicks in very often, at least on my quad-core device (which would be okay if the noise wasn't so annoying – it's a quad core CPU, after all). The RPM setting for level 1 is rather high (2480 RPM according to multiple users), and might be lowered in a future BIOS update, which might alleviate part of the problem (at least for low CPU loads).
 
 The T540p is not affected by either problem and produces much less noise (it has a larger fan and heatsink assembly).
 
@@ -176,7 +176,7 @@ There is only preliminary support for the trackpoint buttons on Linux, but this 
 
 Devices known to be affected: T540p
 
-There is no FHD IPS screen for the T540p, so many people are going to buy it with a 3k IPS screen. There is an ongoing discussion whether or not the screen can be set to FHD resolution without a loss of quality. According to measurements, the color representation is not perfect (there seems to be a slight green cast), but this should only be an issue for professionals and can be partially resolved by doing a professional calibration.
+There is no FHD IPS screen for the T540p, so many people are going to buy it with a 3k IPS screen. There is an ongoing discussion whether or not the screen can be set to FHD resolution without a loss of quality. According to measurements, the color representation is not perfect (there seems to be a slight green cast), but this should only be an issue for professionals and can be partially resolved by doing a screen calibration.
 
 * http://forum.notebookreview.com/lenovo/739127-t540p-3k-panel-pros-cons.html
 
