@@ -14,20 +14,20 @@ Interestingly, the problem does not seem to occur using Linux (but more testing 
 
 More information: (some forum threads are in German)
 
-* http://thinkpad-forum.de/threads/169484-Erfahrungsbericht-T540p
-* https://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-randomly-goes-to-sleep-when-docked-in-Ultra-Dock-with-135w/td-p/1348283
-* http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-T440p-UltraDock-external-display-issues/td-p/1368847
-* http://thinkpad-forum.de/threads/169364-T540p-UltraDock-amp-Power-Supply-Probleme
-* http://www.youtube.com/watch?v=DsVSycSX3l0
-* http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/t540p-power-supply-problems/td-p/1358527
-* http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-with-UltraDock-USB-Problems/td-p/1356945
-* http://forums.lenovo.com/t5/T4-T5-und-neuere-T-Serie/T540p-St%C3%A4ndig-Flugzeugmodus/td-p/1356733
-* https://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-problems-with-external-displays-via-ultra-dock-occasional/td-p/1366225 (links to some interesting threads in the Intel forums)
-* http://forums.lenovo.com/t5/T4-T5-und-neuere-T-Serie/T540p-Hotkey-Treiber-Problem/td-p/1354461
+* [thinkpad-forum.de — Erfahrungsbericht T540p](http://thinkpad-forum.de/threads/169484-Erfahrungsbericht-T540p)
+* [forums.lenovo.com — T540p randomly goes to sleep when docked in Ultra Dock with 135w power supply](https://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-randomly-goes-to-sleep-when-docked-in-Ultra-Dock-with-135w/td-p/1348283)
+* [forums.lenovo.com — T540p/T440p+UltraDock+external display issues](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-T440p-UltraDock-external-display-issues/td-p/1368847)
+* [thinkpad-forum.de — T540p / UltraDock & Power Supply Probleme](http://thinkpad-forum.de/threads/169364-T540p-UltraDock-amp-Power-Supply-Probleme)
+* [youtube.com — 135 Watt Power Supply Bug vom T440p](http://www.youtube.com/watch?v=DsVSycSX3l0)
+* [forums.lenovo.com — T540p power supply problems](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/t540p-power-supply-problems/td-p/1358527)
+* [forums.lenovo.com — T540p with UltraDock USB Problems](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-with-UltraDock-USB-Problems/td-p/1356945)
+* [forums.lenovo.com — T540p - Ständig Flugzeugmodus](http://forums.lenovo.com/t5/T4-T5-und-neuere-T-Serie/T540p-St%C3%A4ndig-Flugzeugmodus/td-p/1356733)
+* [forums.lenovo.com — T440p problems with external displays via ultra dock (occasional flicker, reconfiguration)](https://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-problems-with-external-displays-via-ultra-dock-occasional/td-p/1366225 (links to some interesting threads in the Intel forums))
+* [forums.lenovo.com — T540p Hotkey-Treiber Problem](http://forums.lenovo.com/t5/T4-T5-und-neuere-T-Serie/T540p-Hotkey-Treiber-Problem/td-p/1354461)
 
 In some cases, it even happens without docking station (I assume this is a unrelated hardware defect, but still worth mentioning):
 
- * http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-Intermittent-power-supply-connector/td-p/1372939
+ * [forums.lenovo.com — T540p - Intermittent power supply connector](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-Intermittent-power-supply-connector/td-p/1372939)
 
 ### Fan noise/vibrations
 
