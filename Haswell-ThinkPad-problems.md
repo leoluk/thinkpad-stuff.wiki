@@ -1,6 +1,94 @@
 This page is supposed to be a comprehensive up-to-date overview of the many different problems with new Haswell ThinkPad series (??40). I try to be as accurate as possible, but I can't promise that all details are correct. Feel free to add additional information or correct mistakes! Most problems probably affect more devices than indicated below, there's just not enough data.
 
+### Power supply problem / docking station monitor disconnection bug
+
+Devices known to be affected: T540p, T440p, W540p, probably all other Haswell models with quad-core CPU
+
+There are many reports of devices and monitors randomly disconnecting/reconnecting using a docking station, brightness randomly switching due to power supply disconnection and error messages being displayed by the Lenovo Energy manager ("Lenovo Energy Manager has found a problem with your power supply and has activated the Airplane mode" or similar). I experienced the problem with my own device as well (T440p).
+
+One user reports that the problem only occurs while USB devices are attached to the docking station. Another user has solved the issue by using a 170W power supply. Some users are reporting that they can reproduce the issue by wiggling the connector, other's couldn't reproduce it that way. Some users report that installing the power management driver gtku07ww solves the problems, for others it doesn't help.
+
+I actually haven't seen any reports of unaffected devices.
+
+In my experience, the problem *does not* occurs using Linux 
+
+More information: (some forum threads are in German)
+
+* http://thinkpad-forum.de/threads/169484-Erfahrungsbericht-T540p
+* https://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-randomly-goes-to-sleep-when-docked-in-Ultra-Dock-with-135w/td-p/1348283
+* http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-T440p-UltraDock-external-display-issues/td-p/1368847
+* http://thinkpad-forum.de/threads/169364-T540p-UltraDock-amp-Power-Supply-Probleme
+* http://www.youtube.com/watch?v=DsVSycSX3l0
+* http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/t540p-power-supply-problems/td-p/1358527
+* http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-with-UltraDock-USB-Problems/td-p/1356945
+* http://forums.lenovo.com/t5/T4-T5-und-neuere-T-Serie/T540p-St%C3%A4ndig-Flugzeugmodus/td-p/1356733
+* https://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-problems-with-external-displays-via-ultra-dock-occasional/td-p/1366225 (links to some interesting threads in the Intel forums)
+* http://forums.lenovo.com/t5/T4-T5-und-neuere-T-Serie/T540p-Hotkey-Treiber-Problem/td-p/1354461
+
+In some cases, it even happens without docking station (I assume this is a unrelated hardware defect, but still worth mentioning):
+
+ * http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-Intermittent-power-supply-connector/td-p/1372939
+
+### Fan noise/vibrations
+
+Devices known to be affected: T440p
+
+There are many reports of rattling noises with the T440p. Not all devices are affected, but replacing the fan did not always fix the problem. Devices without Nvidia graphics card seem to be affected more often. Applying pressure to the case just above the F3 button makes the noise disappear in some cases. 
+
+The fan noise on the lowest level is still annoyingly loud on "good" devices. On my device, there was an annoying, high-pitched tone in addition to the normal air stream sound. The fan kicks in very often, at least on my quad-core device (which would be okay if the noise wasn't so annoying – it's a quad core CPU, after all). The RPM setting for level 1 is rather high (??? RPM according to multiple users), and might be lowered in a future BIOS update, which might alleviate part of the problem (at least for low CPU loads).
+
+The T540p is not affected by either problem and produces much less noise (it has a larger fan and heatsink assembly).
+
+* http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-fan-terrible-noisy/td-p/1346473
+* http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-poor-build-quality-and-very-loud-fans/td-p/1358613 
+* http://forums.lenovo.com/t5/T4-T5-und-neuere-T-Serie/T440p-L%C3%BCfter-laut-Vibrationen/td-p/1355045
+* http://thinkpad-forum.de/threads/168301-T440p-nerviger-L%C3%BCfter
+* http://www.notebookcheck.com/Test-Lenovo-ThinkPad-T440p-20AN-006VGE-Notebook.107550.0.html
+* http://forum.notebookreview.com/lenovo/737159-t440p-first-impressions-69.html
+
+
+### Backlight bleeding
+
+Devices known to be affected: at least T440p and T540p, probably all models with IPS screen
+
+The problem is probably caused by manufacturing tolerances which result in pressure to the screen edges. The backlight bleeding is only visible on dark backgrounds and is more prominent with a bright backlight setting, which is why the problem seems to disappear after a OS is loaded. In my experience, it is still clearly visible after booting on a very dark screen, but is only a minor issue.
+
+ * http://forum.notebookreview.com/lenovo/737159-t440p-first-impressions-8.html#post9449534 (many other related comments in the same thread)
+
+
+### Random bluescreens on Windows
+
+Devices known to be affected: T440p, T540p
+
+There are some reports of bluescreens or crashes while installing drivers, sometimes even randomly. The error message is always `DRIVER_POWER_STATE_FAILURE`.
+
+It happened to me while installing the Intel chipset driver on Windows 8.1 and it could be reliably triggered by running the Samsung Magician software. On Windows 7, it happened randomly. The error message was always the same. I unfortunately had no time yet to analyze the crash dumps.
+
+* https://forums.lenovo.com/t5/T400-T500-and-newer-T-series/Driver-Power-State-Failure-Win-8-doesn-t-boot-after-using-system/m-p/1372409
+* http://thinkpad-forum.de/threads/169156-Hilfe-bei-WIN-8-Instalation-gesucht-Helligkeit-und-Netzwek-gehen-nicht
+* https://thinkpad-forum.de/threads/168630-Fragen-zum-T540p-mit-3k-Stellt-sie-jetzt!/page15
+
+### Wireless driver problems
+
+Devices known to be affected: T440p, most likely all with AC7260 wireless
+
+There is one report of performance problems with the Intel AC7260 wireless card on Windows. Multiple users are affected, but it seems to be related to 802.11n. Switching to 802.11g seems to be a workaround. The problem is not limited to ThinkPads and there might be a driver/firmware update in the future.
+
+* http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440P-WiFi-issue/td-p/1365179
+ 
+ 
+Some configurations have a Realtek RTL8192EE wireless chip instead, which is not supported on Linux yet. There are some complaints by users who did not know this:
+
+* http://askubuntu.com/questions/376732/thinkpad-t440p-wireless-network-controller
+* https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1239578 (obligatory Ubuntu hardware support bug report)
+
+This is not Lenovo's fault, I'm just including it here for the sake of completeness.
+
+
+## Linux compatibility
+
 ### Linux BIOS corruption/brick
+
 Devices known to be affected: T540p
 
 There seems to be a BIOS bug which reliably bricks the device while booting Linux. It might be related to UEFI, SecureBoot and the Debian build of grub2, but the problem is still under investigation. BIOS versions 1.11 and 1.08 are known to be affected. There is no known fix except a motherboard replacement.
@@ -9,6 +97,7 @@ A user reports that he's successfully running OpenSuse 13.1 using GPT and presum
 
 * https://plus.google.com/+MarcMERLIN/posts/4RDPCGYCDWq
 * http://www.reddit.com//r/linux/comments/1tymc4/lenovo_thinkpad_t540p_bricked_booting_linux/
+* https://thinkpad-forum.de/threads/169216-Bios-wiederherstellen-aber-wie
 
 ### Linux Optimus memory/disk corruption
 
@@ -19,43 +108,39 @@ Disabling/enabling the dedicated graphics using bbswitch/Bumblebee on a T440p wi
 * https://github.com/Bumblebee-Project/bbswitch/issues/78
 * https://bbs.archlinux.org/viewtopic.php?id=172526 (scroll down)
 
+### Linux docking station display freeze
+
+In many cases, attaching an external monitor to a docking station freezes the Xorg server until the laptop is undocked. This seems to be a timing-related problem. It's not entirely clear to me whether this is a bug in the kernel driver or the hardware. There's a working (but highly experimental) kernel patch which seems to resolve the issue in most cases.
+
+* https://bugs.freedesktop.org/show_bug.cgi?id=71267
+* https://bugzilla.redhat.com/show_bug.cgi?id=1036974
+
+
 ### Linux low audio quality 
 
-Devices known to be affected: all
+Devices known to be affected: all of them, as far as I know
 
-The new audio setup works perfectly fine on Windows using the proprietary Dolby Advanced Audio v2 technology, but the sound quality is unusably low on Linux. The speaker placement seems to be fine-tuned for use with this proprietary driver and does not work correctly without. In previous models, the Dolby driver only enhanced the audio quality, it was still quite good without. Now it seems to be a requirement.
+The new audio setup works perfectly fine on Windows using the proprietary Dolby Advanced Audio v2/Home Theater technology, but the sound quality is unusably low on Linux. The speaker placement seems to be fine-tuned for use with this proprietary driver and does not work correctly without. In previous models, the Dolby driver only enhanced the audio quality, it was still quite good without. Now it seems to be a requirement.
 
-<!-- TODO: upload samples -->
+There isn't going to be an easy fix for this, unless Dolby releases a Linux driver or publishes more information on what exactly their software is doing (which is unlikely).
 
-There isn't going to be an easy fix for this, unless Dolby publishes a Linux driver or more information on what exactly their software is doing (which is unlikely).
+There are suggestions to use the PulseAudio equalizer or the "Crystalizer" and "Extra Stereo" plugins of Audacious on Linux, which make the audio output indeed a bit more bearable, but it's still no comparision with Windows. It might be possible to run Windows in a VM and route all audio through it, but it would increase audio latency (and is not really a nice workaround). There's a commercial product (SoundPimp) which is similar to Dolby Advanced Audio, which is also available for Linux, but as far as I know, no-one has tried if it improves the audio quality in this case. Given that the speakers are fine-tuned for the Dolby software, it's unlikely that it solves the problem.
 
-There are suggestions to use the PulseAudio equalizer or the "Crystalizer" and "Extra Stereo" plugins of Audacious on Linux, which make the audio output indeed a bit more bearable, but it's still no comparision with Windows. It might be possible to run Windows in a VM and route all audio through it, but it would increase audio latency (and is not a very nice workaround).
+* http://thinkpad-forum.de/threads/151467-Suche-Dolby-Home-Theater-%C3%84quivalent-f%C3%BCr-Linux
+* http://ubuntuforums.org/showthread.php?t=2151714
+* http://askubuntu.com/questions/254089/how-can-one-get-sound-louder-for-a-laptop-that-comes-with-dolby-home-theater
 
-### Fan noise/vibrations
+Not to be mistaken with Dolby Digital, which is something completely different which works fine on Linux.
 
-Devices known to be affected: T440p
+### Minor Linux problems
 
-There are many reports of rattling noises with the T440p. Not all devices are affected, but replacing the fan did not always fix the problem. The fan noise on the lowest level is still annoyingly loud on "good" devices. On my device, there was an annoying, high-pitched tone in addition to the normal air stream sound. The fan kicks in very often on quad-core devices, even on very low loads.
+Devices known to be affected: T440p, maybe T540p and W540p
 
-The RPM setting for the lowest level is rather high (??? RPM according to multiple users), and might be lowered in a future BIOS update, which might alleviate part of the problem (at least for low CPU loads).
+These are going to be resolved sooner or later.
 
-The T540p is not affected by either problem and produces much less noise (it has a larger fan and heatsink assembly).
-
-### Backlight bleeding
-
-Devices known to be affected: at least T440p and T540p, probably all models with IPS screen
-
-The problem is probably caused by manufacturing tolerances which result in pressure to the screen edges. The backlight bleeding is only visible on dark backgrounds and is more prominent with a bright backlight setting, which is why the problem seems to disappear after a OS is loaded. In my experience, it is still clearly visible after booting on a very dark screen, but is only a minor annoyance.
-
-### Power supply pr/ docking station disconnect bug
-
-Devices known to be affected: T540p, T440p, W540p, probably all other Haswell models with quad-core CPU
-
-There are many reports of disc
-
-### Random bluescreens on Windows
-
-Devices known to be affected
+ * `tp_smapi` no longer working (battery charging control)
+ * backlight hotkeys not working as expected, can be fixed by adding `acpi_osi="!Windows 2012"` to the boot parameters
+ 
 
 ## Minor problems / annoyances
 
@@ -65,22 +150,50 @@ These aren't really problems/bugs as these are deliberate design decisions by Le
 
 Devices known to be affected: T440p, T540p, probably any other device with a GT730M
 
+There are many complaints that the dedicated Nvidia GT730M graphics cards has only average performance and is mainly targeted at gamers, not professional users (who care about CUDA/OpenCL performance). I did not really look into this, it's still a huge improvement over the integrated Intel graphics (but the difference isn't as significant as it used to be in previous models – the Intel graphics improved a lot). Other reports are saying that Lenovo used the GK208 graphics core instead of GK107 which is slower, and that the performance is limited by the PCI bus, both of which may or may not be true. Some first reviews indicate that it's not slower than the GT730M in other devices.
+
+* http://forum.notebookreview.com/lenovo/737159-t440p-first-impressions-28.html
+
+
 ### ClickPad/TrackPoint usability
 
 Devices known to be affected: all
 
 I actually like the new touchpad, but many, many people are complaining about it (loud noise when pressing it down, huge manufacturing tolerances, integrated trackpoint buttons hard to reach, ...) so I'm going to mention it here.
 
-One particular problem which I experienced as well is the inability of the Windows driver to recognize a single middle mouse button click (only scrolling works). None of the suggested fixes seems to work, but this might be fixed with a driver update in the future.
+One particular problem which I experienced as well is the inability of the Windows driver to recognize a single middle mouse button click (only scrolling works). None of the suggested fixes seem to work, but this might be fixed with a driver update in the future.
+
+* http://forum.notebookreview.com/lenovo/728742-new-thinkpad-trackpoint-clickpad-mouse-buttons-questions.html
 
 There is only preliminary support for the trackpoint buttons on Linux, but this is going to get better.
 
-### UltraBay
+* https://bbs.archlinux.org/viewtopic.php?pid=1362771
+* https://bugs.launchpad.net/ubuntu/+source/xserver-xorg-input-evdev/+bug/1246683
+* https://aur.archlinux.org/packages/xf86-input-evdev-trackpoint/
 
-Many 
 
 ### 3k screen scaling / slow scrolling
 
 Devices known to be affected: T540p
 
-There is no FHD IPS screen for the T540p, so many people are going to buy it with a 3k screen. There is an ongoing discussion whether or not the screen can be set to FHD resolution without a loss of quality.
+There is no FHD IPS screen for the T540p, so many people are going to buy it with a 3k IPS screen. There is an ongoing discussion whether or not the screen can be set to FHD resolution without a loss of quality. According to measurements, the color representation is not perfect (there seems to be a slight green cast), but this should only be an issue for professionals and can be partially resolved by doing a professional calibration.
+
+* http://forum.notebookreview.com/lenovo/739127-t540p-3k-panel-pros-cons.html
+
+### Other complaints
+
+Devices known to be affected: T540p, T440p, W540p (partially)
+
+I haven't looked into these and do not agree with all of them, but these are some other complaints:
+
+* No more clamshell design.
+* No more ExpressCard slow.
+* No more ThinkLight.
+* Keyboard backlight is leaking.
+* UltraBay is no longer hotpluggable.
+
+* http://www.notebookchat.com/index.php?topic=44124.0
+* http://forum.notebookreview.com/lenovo/740742-t440p-owners-thread-9.html
+
+There are some other build quality problems as well. The edge around the case is rather sharp and some users are reporting that it scratches their hand while typing. On my device, one of the two Wifi/Bluetooth antennas was not connected and it did not work correctly. I was able to connect them myself, but this is something which just shouldn't happen.
+ 
