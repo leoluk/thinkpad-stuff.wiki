@@ -181,6 +181,7 @@ Devices known to be affected: T540p
 There is no FHD IPS screen for the T540p, so many people are going to buy it with a 3k IPS screen. There is an ongoing discussion whether or not the screen can be set to FHD resolution without a loss of quality. According to measurements, the color representation is not perfect (there seems to be a slight green cast), but this should only be an issue for professionals and can be partially resolved by doing a screen calibration.
 
 * http://forum.notebookreview.com/lenovo/739127-t540p-3k-panel-pros-cons.html
+* http://forum.notebookreview.com/lenovo/736142-t540p-8.html
 
 ### Other complaints
 
