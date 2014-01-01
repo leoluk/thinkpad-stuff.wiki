@@ -14,16 +14,16 @@ Interestingly, the problem does not seem to occur using Linux (but more testing 
 
 More information: (some forum threads are in German)
 
-* [thinkpad-forum.de – Erfahrungsbericht T540p](http://thinkpad-forum.de/threads/169484-Erfahrungsbericht-T540p)
 * [forums.lenovo.com – T540p randomly goes to sleep when docked in Ultra Dock with 135w power supply](https://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-randomly-goes-to-sleep-when-docked-in-Ultra-Dock-with-135w/td-p/1348283)
 * [forums.lenovo.com – T540p/T440p+UltraDock+external display issues](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-T440p-UltraDock-external-display-issues/td-p/1368847)
-* [thinkpad-forum.de – T540p / UltraDock & Power Supply Probleme](http://thinkpad-forum.de/threads/169364-T540p-UltraDock-amp-Power-Supply-Probleme)
-* [youtube.com – 135 Watt Power Supply Bug vom T440p](http://www.youtube.com/watch?v=DsVSycSX3l0)
 * [forums.lenovo.com – T540p power supply problems](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/t540p-power-supply-problems/td-p/1358527)
 * [forums.lenovo.com – T540p with UltraDock USB Problems](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-with-UltraDock-USB-Problems/td-p/1356945)
 * [forums.lenovo.com – T540p - Ständig Flugzeugmodus](http://forums.lenovo.com/t5/T4-T5-und-neuere-T-Serie/T540p-St%C3%A4ndig-Flugzeugmodus/td-p/1356733)
 * [forums.lenovo.com – T440p problems with external displays via ultra dock (occasional flicker, reconfiguration)](https://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-problems-with-external-displays-via-ultra-dock-occasional/td-p/1366225 (links to some interesting threads in the Intel forums))
 * [forums.lenovo.com – T540p Hotkey-Treiber Problem](http://forums.lenovo.com/t5/T4-T5-und-neuere-T-Serie/T540p-Hotkey-Treiber-Problem/td-p/1354461)
+* [thinkpad-forum.de – Erfahrungsbericht T540p](http://thinkpad-forum.de/threads/169484-Erfahrungsbericht-T540p)
+* [thinkpad-forum.de – T540p / UltraDock & Power Supply Probleme](http://thinkpad-forum.de/threads/169364-T540p-UltraDock-amp-Power-Supply-Probleme)
+* [youtube.com – 135 Watt Power Supply Bug vom T440p](http://www.youtube.com/watch?v=DsVSycSX3l0)
 
 In some cases, it even happens without docking station (I assume this is a unrelated hardware defect, but still worth mentioning):
 
@@ -39,12 +39,12 @@ The fan noise on the lowest level is still annoyingly loud on "good" devices. On
 
 The T540p is not affected by either problem and produces much less noise (it has a larger fan and heatsink assembly).
 
-* http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-fan-terrible-noisy/td-p/1346473
-* http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-poor-build-quality-and-very-loud-fans/td-p/1358613 
-* http://forums.lenovo.com/t5/T4-T5-und-neuere-T-Serie/T440p-L%C3%BCfter-laut-Vibrationen/td-p/1355045
-* http://thinkpad-forum.de/threads/168301-T440p-nerviger-L%C3%BCfter
-* http://www.notebookcheck.com/Test-Lenovo-ThinkPad-T440p-20AN-006VGE-Notebook.107550.0.html
-* http://forum.notebookreview.com/lenovo/737159-t440p-first-impressions-69.html
+* [forums.lenovo.com – T440p - fan terrible noisy](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-fan-terrible-noisy/td-p/1346473)
+* [forums.lenovo.com – T440p poor build quality and very loud fans](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-poor-build-quality-and-very-loud-fans/td-p/1358613 )
+* [forums.lenovo.com – T440p - Lüfter laut, Vibrationen](http://forums.lenovo.com/t5/T4-T5-und-neuere-T-Serie/T440p-L%C3%BCfter-laut-Vibrationen/td-p/1355045)
+* [thinkpad-forum.de – T440p nerviger Lüfter](http://thinkpad-forum.de/threads/168301-T440p-nerviger-L%C3%BCfter)
+* [notebookcheck.com – Test Lenovo ThinkPad T440p 20AN-006VGE](http://www.notebookcheck.com/Test-Lenovo-ThinkPad-T440p-20AN-006VGE-Notebook.107550.0.html)
+* [forum.notebookreview.com – T440p first impressions](http://forum.notebookreview.com/lenovo/737159-t440p-first-impressions-69.html)
 
 
 ### Backlight bleeding
@@ -53,7 +53,7 @@ Devices known to be affected: at least T440p and T540p, probably all models with
 
 The problem is probably caused by manufacturing tolerances which result in pressure to the screen edges. The backlight bleeding is only visible on dark backgrounds and is more prominent with a bright backlight setting, which is why the problem seems to disappear after a OS is loaded. In my experience, it is still clearly visible after booting on a very dark screen, but is only a minor issue. The problem is much worse on some devices than on others.
 
- * http://forum.notebookreview.com/lenovo/737159-t440p-first-impressions-8.html#post9449534 (many other related comments in the same thread)
+ * [forum.notebookreview.com – T440p first impressions](http://forum.notebookreview.com/lenovo/737159-t440p-first-impressions-8.html#post9449534 (many other related comments in the same thread))
 
 ### Random bluescreens on Windows
 
@@ -63,9 +63,9 @@ There are some reports of bluescreens or crashes while installing drivers, or so
 
 It happened to me while installing the Intel chipset driver on Windows 8.1 and it can be reliably triggered by running the Samsung Magician software. On Windows 7, it happened a few times without an obvious cause. The error message was always the same. I unfortunately had no time yet to analyze the crash dumps.
 
-* https://forums.lenovo.com/t5/T400-T500-and-newer-T-series/Driver-Power-State-Failure-Win-8-doesn-t-boot-after-using-system/m-p/1372409
-* http://thinkpad-forum.de/threads/169156-Hilfe-bei-WIN-8-Instalation-gesucht-Helligkeit-und-Netzwek-gehen-nicht
-* https://thinkpad-forum.de/threads/168630-Fragen-zum-T540p-mit-3k-Stellt-sie-jetzt!/page15
+* [forums.lenovo.com – Driver Power State Failure - Win 8 doesn't boot after using system update](https://forums.lenovo.com/t5/T400-T500-and-newer-T-series/Driver-Power-State-Failure-Win-8-doesn-t-boot-after-using-system/m-p/1372409)
+* [thinkpad-forum.de – Hilfe bei WIN 8 Installation gesucht](http://thinkpad-forum.de/threads/169156-Hilfe-bei-WIN-8-Instalation-gesucht-Helligkeit-und-Netzwek-gehen-nicht)
+* [thinkpad-forum.de – Fragen zum T540p mit 3k? Stellt sie jetzt?](https://thinkpad-forum.de/threads/168630-Fragen-zum-T540p-mit-3k-Stellt-sie-jetzt!/page15)
 
 ### Wireless driver problems
 
@@ -73,13 +73,12 @@ Devices known to be affected: T440p, most likely all with AC7260 wireless
 
 There is one report of performance problems with the Intel AC7260 wireless card on Windows. Multiple users are affected, but it seems to be related to 802.11n. Switching to 802.11g seems to be a workaround. The problem is not limited to ThinkPads and there might be a driver/firmware update in the future.
 
-* http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440P-WiFi-issue/td-p/1365179
- 
+* [forums.lenovo.com – T440P: WiFi issue](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440P-WiFi-issue/td-p/1365179)
  
 Some configurations have a Realtek RTL8192EE wireless chip instead, which is not supported on Linux (yet?). There are some complaints by users who did not know this, example:
 
-* http://askubuntu.com/questions/376732/thinkpad-t440p-wireless-network-controller
-* https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1239578 (obligatory Ubuntu hardware support bug report)
+* [askubuntu.com – Thinkpad T440p wireless network controller](http://askubuntu.com/questions/376732/thinkpad-t440p-wireless-network-controller)
+* [bugs.launchpad.net – No wireless support for Realtek RTL8192EE (10ec:818b)](https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1239578 (obligatory Ubuntu hardware support bug report))
 
 This is not Lenovo's fault, I'm just including it here for the sake of completeness.
 
@@ -94,8 +93,8 @@ There seems to be a BIOS bug which reliably bricks the device while booting Linu
 A user reports that he's successfully running OpenSuse 13.1 using UEFI with Secure Boot (UEFI BIOS version 1.14). The author of this page used Arch Linux with Gummiboot and Ubuntu with Grub2 on a T440p with BIOS 1.17 without experiencing any problems.
 
 * https://plus.google.com/+MarcMERLIN/posts/4RDPCGYCDWq
-* http://www.reddit.com//r/linux/comments/1tymc4/lenovo_thinkpad_t540p_bricked_booting_linux/
-* https://thinkpad-forum.de/threads/169216-Bios-wiederherstellen-aber-wie
+* [reddit.com – Lenovo Thinkpad T540p bricked booting linux](http://www.reddit.com//r/linux/comments/1tymc4/lenovo_thinkpad_t540p_bricked_booting_linux/)
+* [thinkpad-forum.de – Bios wiederherstellen, aber wie](https://thinkpad-forum.de/threads/169216-Bios-wiederherstellen-aber-wie)
 
 ### Linux Optimus memory/disk corruption
 
@@ -105,8 +104,8 @@ Disabling/enabling the dedicated graphics using bbswitch/Bumblebee on a T440p wi
 
 Apparently, older BIOS revisions are not affected, so don't update for now!
 
-* https://github.com/Bumblebee-Project/bbswitch/issues/78
-* https://bbs.archlinux.org/viewtopic.php?id=172526 (scroll down)
+* [github.com – Memory/data corruption / crash on Lenovo T440p (GT 730M)](https://github.com/Bumblebee-Project/bbswitch/issues/78)
+* [bbs.archlinux.org – T440p 20AWS02A00 and (Arch)Linux compatibility](https://bbs.archlinux.org/viewtopic.php?id=172526 (scroll down))
 
 ### Linux docking station display freeze
 
@@ -114,8 +113,8 @@ Devices known to be affected: all Haswell ThinkPad with a docking connector
 
 In many cases, attaching an external monitor to a docking station freezes the Xorg server until the laptop is undocked. This seems to be a timing-related problem. It's not entirely clear to me whether this is a bug in the kernel driver or the hardware. There's a working (but highly experimental) kernel patch which seems to resolve the issue in most cases.
 
-* https://bugs.freedesktop.org/show_bug.cgi?id=71267
-* https://bugzilla.redhat.com/show_bug.cgi?id=1036974
+* [bugs.freedesktop.org – Bug 71267 - sna: (Haswell) X-server freezes when enabling DP at docking station](https://bugs.freedesktop.org/show_bug.cgi?id=71267)
+* [bugzilla.redhat.com – Bug 1036974 - Thinkpad t440s freezes in Ultra Dock with external monitors](https://bugzilla.redhat.com/show_bug.cgi?id=1036974)
 
 
 ### Linux low audio quality 
@@ -128,9 +127,9 @@ There isn't going to be an easy fix for this, unless Dolby releases a Linux driv
 
 There are suggestions to use the PulseAudio equalizer or the "Crystalizer" and "Extra Stereo" plugins of Audacious on Linux, which make the audio output indeed a bit more bearable, but it's still no comparision with Windows. It might be possible to run Windows in a VM and route all audio through it, but it would increase audio latency (and is not really a nice workaround). There's a commercial product (SoundPimp) which is similar to Dolby Advanced Audio, which is also available for Linux, but as far as I know, no-one has tried if it improves the audio quality in this case. Given that the speakers are fine-tuned for the Dolby software, it's unlikely that it solves the problem.
 
-* http://thinkpad-forum.de/threads/151467-Suche-Dolby-Home-Theater-%C3%84quivalent-f%C3%BCr-Linux
-* http://ubuntuforums.org/showthread.php?t=2151714
-* http://askubuntu.com/questions/254089/how-can-one-get-sound-louder-for-a-laptop-that-comes-with-dolby-home-theater
+* [thinkpad-forum.de – Suche Dolby-Home-Theater-Äquivalent für Linux](http://thinkpad-forum.de/threads/151467-Suche-Dolby-Home-Theater-%C3%84quivalent-f%C3%BCr-Linux)
+* [ubuntuforums.org – Dolby Home Theater](http://ubuntuforums.org/showthread.php?t=2151714)
+* [askubuntu.com – How can one get sound louder for a laptop that comes with Dolby Home Theater?](http://askubuntu.com/questions/254089/how-can-one-get-sound-louder-for-a-laptop-that-comes-with-dolby-home-theater)
 
 Not to be mistaken with Dolby Digital, which is something completely different which works fine on Linux.
 
@@ -153,7 +152,7 @@ Devices known to be affected: T440p, T540p, probably any other device with a GT7
 
 There are many complaints that the dedicated Nvidia GT730M graphics cards has only average performance and is mainly targeted at gamers, not professional users (who care about CUDA/OpenCL performance). I did not really look into this, it's still a huge improvement over the integrated Intel graphics (but the difference isn't as significant as it used to be in previous models – the Intel graphics improved a lot). Other reports are saying that Lenovo used the GK208 graphics core instead of GK107 which is slower, and that the performance is limited by the PCI bus, both of which may or may not be true. Some first reviews indicate that it's not slower than the GT730M in other devices.
 
-* http://forum.notebookreview.com/lenovo/737159-t440p-first-impressions-28.html
+* [forum.notebookreview.com – T440p first impressions](http://forum.notebookreview.com/lenovo/737159-t440p-first-impressions-28.html)
 
 
 ### ClickPad/TrackPoint usability
@@ -164,13 +163,13 @@ I actually like the new touchpad, but many, many people are complaining about it
 
 One particular problem which I experienced as well is the inability of the Windows driver to recognize a single middle mouse button click (only scrolling works). None of the suggested fixes seem to work, but this might be fixed with a driver update in the future.
 
-* http://forum.notebookreview.com/lenovo/728742-new-thinkpad-trackpoint-clickpad-mouse-buttons-questions.html
+* [forum.notebookreview.com – New Thinkpad trackpoint clickpad/mouse buttons questions](http://forum.notebookreview.com/lenovo/728742-new-thinkpad-trackpoint-clickpad-mouse-buttons-questions.html)
 
 There is only preliminary support for the trackpoint buttons on Linux, but this is going to get better.
 
-* https://bbs.archlinux.org/viewtopic.php?pid=1362771
-* https://bugs.launchpad.net/ubuntu/+source/xserver-xorg-input-evdev/+bug/1246683
-* https://aur.archlinux.org/packages/xf86-input-evdev-trackpoint/
+* [bbs.archlinux.org – xf86-input-evdev-trackpoint - Still no middle mouse scroll on T440p](https://bbs.archlinux.org/viewtopic.php?pid=1362771)
+* [aur.archlinux.org – xf86-input-evdev-trackpoint](https://aur.archlinux.org/packages/xf86-input-evdev-trackpoint/)
+* [bugs.launchpad.net – Bug #1246683 “Middle button does not work for scrolling”](https://bugs.launchpad.net/ubuntu/+source/xserver-xorg-input-evdev/+bug/1246683)
 
 
 ### 3k screen scaling / slow scrolling
@@ -179,8 +178,8 @@ Devices known to be affected: T540p
 
 There is no FHD IPS screen for the T540p, so many people are going to buy it with a 3k IPS screen. There is an ongoing discussion whether or not the screen can be set to FHD resolution without a loss of quality. According to measurements, the color representation is not perfect (there seems to be a slight green cast), but this should only be an issue for professionals and can be partially resolved by doing a screen calibration.
 
-* http://forum.notebookreview.com/lenovo/739127-t540p-3k-panel-pros-cons.html
-* http://forum.notebookreview.com/lenovo/736142-t540p-8.html
+* [forum.notebookreview.com – T540p / 3K Panel Pros and Cons](http://forum.notebookreview.com/lenovo/739127-t540p-3k-panel-pros-cons.html)
+* [forum.notebookreview.com – T540p!!!](http://forum.notebookreview.com/lenovo/736142-t540p-8.html)
 
 ### Other complaints
 
@@ -194,8 +193,8 @@ I haven't looked into these and do not agree with all of them, but these are som
 * Keyboard backlight is leaking.
 * UltraBay is no longer hotpluggable.
 
-* http://www.notebookchat.com/index.php?topic=44124.0
-* http://forum.notebookreview.com/lenovo/740742-t440p-owners-thread-9.html
+* [notebookchat.com – Test Lenovo ThinkPad T440p 20AN-006VGE Notebook](http://www.notebookchat.com/index.php?topic=44124.0)
+* [forum.notebookreview.com – T440p Owner's Thread](http://forum.notebookreview.com/lenovo/740742-t440p-owners-thread-9.html)
 
 There are some other build quality problems as well. The edge around the case is rather sharp and some users are reporting that it scratches their hand while typing. On my device, one of the two Wifi/Bluetooth antennas was not connected and it did not work correctly. I was able to connect them myself, but this is something which just shouldn't happen.
  
