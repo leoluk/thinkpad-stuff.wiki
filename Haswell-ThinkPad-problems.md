@@ -91,7 +91,7 @@ Devices known to be affected: T540p
 
 There seems to be a BIOS bug which reliably bricks the device while booting Linux. It might be related to UEFI, SecureBoot and the Debian build of grub2, but the problem is still under investigation. BIOS versions 1.11 and 1.08 are known to be affected. There is no known fix except a motherboard replacement.
 
-A user reports that he's successfully running OpenSuse 13.1 using GPT and presumably UEFI (BIOS 1.09﻿). The author of this page used Arch Linux with Gummiboot and Ubuntu with Grub2 on a T440p with BIOS 1.17 without experiencing any problems.
+A user reports that he's successfully running OpenSuse 13.1 using UEFI with Secure Boot (UEFI BIOS version 1.14). The author of this page used Arch Linux with Gummiboot and Ubuntu with Grub2 on a T440p with BIOS 1.17 without experiencing any problems.
 
 * https://plus.google.com/+MarcMERLIN/posts/4RDPCGYCDWq
 * http://www.reddit.com//r/linux/comments/1tymc4/lenovo_thinkpad_t540p_bricked_booting_linux/
