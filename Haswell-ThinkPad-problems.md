@@ -10,7 +10,7 @@ One user reports that the problem only occurs while USB devices are attached to 
 
 I actually haven't seen any reports of unaffected devices.
 
-In my experience, the problem *does not* occurs using Linux 
+Interestingly, the problem does not seem to occur using Linux.
 
 More information: (some forum threads are in German)
 
