@@ -86,6 +86,8 @@ This is not Lenovo's fault, I'm just including it here for the sake of completen
 
 ### Linux BIOS corruption/brick
 
+* DISABLE the option OS Optimized Defaults in the Restart tab of the BIOS Setup Screen and load defaults before installing Linux.
+
 Devices known to be affected: T540p
 
 There seems to be a BIOS bug which reliably bricks the device while booting Linux. It might be related to UEFI, SecureBoot and the Debian build of grub2, but the problem is still under investigation. BIOS versions 1.11 and 1.08 are known to be affected. There is no known fix except a motherboard replacement.
