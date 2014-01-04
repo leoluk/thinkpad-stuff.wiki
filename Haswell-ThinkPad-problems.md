@@ -1,4 +1,4 @@
-This page is supposed to be a comprehensive up-to-date overview of the many different problems with new Haswell ThinkPad series (??40). I try to be as accurate as possible, but I can't promise that all details are correct. Feel free to add additional information or correct mistakes! If you want to leave a comment, just open a new issue in the issue tracker. Most problems probably affect more devices than indicated below, there's just not enough data.
+This page is supposed to be a comprehensive up-to-date overview of the many different problems with new Haswell ThinkPad series (??40). I try to be as accurate as possible, but I can't promise that all details are correct. **Feel free to add additional information** or correct mistakes! If you want to leave a comment, just open a new issue in the issue tracker. Most problems probably affect more devices than indicated below, there's just not enough data.
 
 ### Power supply problem / docking station monitor disconnect bug
 
