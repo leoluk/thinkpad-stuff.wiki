@@ -27,4 +27,4 @@ english:
 * https://docs.google.com/document/d/1hFTArhNbmpmEBRkwRg0DMbEzLBCl43F1HXoXtJ8cm0k/
 * https://plus.google.com/+TheodoreTso/posts/RE597P95mBn
 * http://www.ubuntu.com/certification/desktop/make/Lenovo/?query=&category=Laptop&level=Any&release=
-
+* https://forums.lenovo.com/t5/Linux-Discussion/T540p-BIOS-reliably-bricks-when-installing-Linux/td-p/1390853
