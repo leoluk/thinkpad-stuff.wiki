@@ -15,3 +15,16 @@ please add your model information to the table.
 bricked | model              |             CPU        | BIOS version     | BIOS date | FW version | UEFI booted | secure booted | linux version
 --------|--------------------|------------------------|------------------|------------|-----------|-------------|---------------|--------------
    NO   | T440s (20AQS00600) | Intel(R) Core(TM) i5-4200U CPU @ 1.60GHz | GJET64WW (2.14 ) | 2013-11-12 |    1.9    |     YES     |      NO       |   3.12.8
+
+
+some documentation on this issue:
+
+german:
+* http://www.heise.de/open/artikel/UEFI-Linux-kann-aktuelle-Thinkpads-beschaedigen-2105920.html
+
+english:
+* https://plus.google.com/+MarcMERLIN/posts/4RDPCGYCDWq
+* https://docs.google.com/document/d/1hFTArhNbmpmEBRkwRg0DMbEzLBCl43F1HXoXtJ8cm0k/
+* https://plus.google.com/+TheodoreTso/posts/RE597P95mBn
+* http://www.ubuntu.com/certification/desktop/make/Lenovo/?query=&category=Laptop&level=Any&release=
+
