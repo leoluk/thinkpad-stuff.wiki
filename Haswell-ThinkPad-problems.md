@@ -90,6 +90,9 @@ This is not Lenovo's fault, I'm just including it here for the sake of completen
 
 Devices known to be affected: T540p
 
+[[Matrix of (un)affected models | 2013 UEFI Linux Brick Issue]]
+
+
 There seems to be a BIOS bug which reliably bricks the device while booting Linux. It might be related to UEFI, SecureBoot and the Debian build of grub2, but the problem is still under investigation. BIOS versions 1.11 and 1.08 are known to be affected. There is no known fix except a motherboard replacement.
 
 A user reports that he's successfully running OpenSuse 13.1 using UEFI with Secure Boot (UEFI BIOS version 1.14). The author of this page used Arch Linux with Gummiboot and Ubuntu with Grub2 on a T440p with BIOS 1.17 without experiencing any problems.
