@@ -14,8 +14,8 @@ please add your model information to the table.
 
 bricked | model              |             CPU        | BIOS version     | BIOS date | FW version | UEFI booted | secure booted | linux version
 --------|--------------------|------------------------|------------------|------------|-----------|-------------|---------------|--------------
-   NO   | T440s (20AQS00600) | Intel(R) Core(TM) i5-4200U CPU @ 1.60GHz | GJET64WW (2.14 ) | 2013-11-12 |    1.9    |     YES     |      NO       |   3.12.8
-
+   NO   | T440s (20AQS00600) | Intel(R) Core(TM) i5-4200U CPU @ 1.60GHz  | GJET64WW (2.14) | 2013-11-12 |    1.9    |     YES     |      NO       |   3.12.8
+   NO   | T440p (20ANCTO1WW) | Intel(R) Core(TM) i7-4800MQ CPU @ 2.70GHz | GLET65WW (2.19) | 2014-01-14 |    1.8    |     YES     |      NO       |   3.13.2
 
 some documentation on this issue:
 
