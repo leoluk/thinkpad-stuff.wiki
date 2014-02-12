@@ -77,12 +77,14 @@ There is one report of performance problems with the Intel AC7260 wireless card 
 
 * [forums.lenovo.com – T440P: WiFi issue](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440P-WiFi-issue/td-p/1365179)
  
-Some configurations have a Realtek RTL8192EE wireless chip instead, which is not supported on Linux (yet?). There are some complaints by users who did not know this, example:
+Some configurations have a Realtek RTL8192EE wireless chip instead, for which there was no Linux compatible firmware available until February 2014. There are some complaints by users who did not know this, example:
 
 * [askubuntu.com – Thinkpad T440p wireless network controller](http://askubuntu.com/questions/376732/thinkpad-t440p-wireless-network-controller)
-* [bugs.launchpad.net – No wireless support for Realtek RTL8192EE (10ec:818b)](https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1239578 (obligatory Ubuntu hardware support bug report))
+* [bugs.launchpad.net – No wireless support for Realtek RTL8192EE (10ec:818b)](https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1239578)
 
-This is not Lenovo's fault, I'm just including it here for the sake of completeness.
+A compatible firmware was committed to the linux-firmware repository at kernel.org:
+
+* [kernel/git/firmware/linux-firmware.git](https://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git/commit/?id=4164c23d2e3b4863ca42d72f40dc7cc5d9fb8c6c)
 
 ## Linux compatibility
 
