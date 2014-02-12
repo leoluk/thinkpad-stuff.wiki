@@ -118,11 +118,14 @@ Apparently, older BIOS revisions are not affected, so don't update for now!
 
 Devices known to be affected: all Haswell ThinkPad with a docking connector
 
-In many cases, attaching an external monitor to a docking station freezes the Xorg server until the laptop is undocked. This seems to be a timing-related problem. It's not entirely clear to me whether this is a bug in the kernel driver or the hardware. There's a working (but highly experimental) kernel patch which seems to resolve the issue in most cases.
+In many cases, attaching an external monitor to a docking station freezes the Xorg server until the laptop is undocked.
 
-* [bugs.freedesktop.org – Bug 71267 - sna: (Haswell) X-server freezes when enabling DP at docking station](https://bugs.freedesktop.org/show_bug.cgi?id=71267)
-* [bugzilla.redhat.com – Bug 1036974 - Thinkpad t440s freezes in Ultra Dock with external monitors](https://bugzilla.redhat.com/show_bug.cgi?id=1036974)
+There is an updated firmware available for the docking stations [3] which resolves this issue! The update executable requires a running Windows OS. A request for an update boot CD has been submitted through the Lenovo community forums [4].
 
+* [1] [bugs.freedesktop.org – Bug 71267 - sna: (Haswell) X-server freezes when enabling DP at docking station](https://bugs.freedesktop.org/show_bug.cgi?id=71267)
+* [2] [bugzilla.redhat.com – Bug 1036974 - Thinkpad t440s freezes in Ultra Dock with external monitors](https://bugzilla.redhat.com/show_bug.cgi?id=1036974)
+* [3] [Lenovo docking station firmware update ](http://support.lenovo.com/en_US/detail.page?DocID=HT081248)
+* [4] [Re: T540p/T440p+UltraDock+external display issues](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-T440p-UltraDock-external-display-issues/m-p/1436365#M92372)
 
 ### Linux low audio quality 
 
