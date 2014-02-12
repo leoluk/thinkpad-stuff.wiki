@@ -111,7 +111,7 @@ Devices known to be affected: T440p, BIOS 1.17
 
 Disabling/enabling the dedicated graphics using bbswitch/Bumblebee on a T440p with the latest BIOS revision crashes the system and corrupts data on the disk and in memory. The problem has been confirmed by multiple users. There are partial workarounds for disabling the card, but the card can't be enabled again without rebooting. The problem might be related to power issues according to Lekensteyn (author of bbswitch), but it can't be reproduced using Windows (tested with Windows 7 and 8.1, suggesting that the Nvidia driver uses a slightly different mechanism to disable the card).
 
-Apparently, older BIOS revisions are not affected, so don't update for now!
+Apparently, older BIOS revisions (up to and including 1.14) are not affected, so don't update for now!
 
 * [github.com – Memory/data corruption / crash on Lenovo T440p (GT 730M)](https://github.com/Bumblebee-Project/bbswitch/issues/78) (my own bug report with some additional research)
 * [bbs.archlinux.org – T440p 20AWS02A00 and (Arch)Linux compatibility](https://bbs.archlinux.org/viewtopic.php?id=172526 (scroll down))
