@@ -39,12 +39,14 @@ The fan noise on the lowest level is still annoyingly loud on "good" devices. On
 
 The T540p is not affected by either problem and produces much less noise (it has a larger fan and heatsink assembly).
 
-* [forums.lenovo.com – T440p - fan terrible noisy](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-fan-terrible-noisy/td-p/1346473)
-* [forums.lenovo.com – T440p poor build quality and very loud fans](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-poor-build-quality-and-very-loud-fans/td-p/1358613 )
-* [forums.lenovo.com – T440p - Lüfter laut, Vibrationen](http://forums.lenovo.com/t5/T4-T5-und-neuere-T-Serie/T440p-L%C3%BCfter-laut-Vibrationen/td-p/1355045)
-* [thinkpad-forum.de – T440p nerviger Lüfter](http://thinkpad-forum.de/threads/168301-T440p-nerviger-L%C3%BCfter)
-* [notebookcheck.com – Test Lenovo ThinkPad T440p 20AN-006VGE](http://www.notebookcheck.com/Test-Lenovo-ThinkPad-T440p-20AN-006VGE-Notebook.107550.0.html)
-* [forum.notebookreview.com – T440p first impressions](http://forum.notebookreview.com/lenovo/737159-t440p-first-impressions-69.html)
+User "Mark_Lenovo", administrator in the Lenovo community forums ([1] page 13), stated that "[...], we are releasing an updated fan design that will be quieter and will have a new FRU (service) part number." When these updated fans are available, is yet to be determined.
+
+* [1] [forums.lenovo.com – T440p - fan terrible noisy](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-fan-terrible-noisy/td-p/1346473)
+* [2] [forums.lenovo.com – T440p poor build quality and very loud fans](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-poor-build-quality-and-very-loud-fans/td-p/1358613 )
+* [3] [forums.lenovo.com – T440p - Lüfter laut, Vibrationen](http://forums.lenovo.com/t5/T4-T5-und-neuere-T-Serie/T440p-L%C3%BCfter-laut-Vibrationen/td-p/1355045)
+* [4] [thinkpad-forum.de – T440p nerviger Lüfter](http://thinkpad-forum.de/threads/168301-T440p-nerviger-L%C3%BCfter)
+* [5] [notebookcheck.com – Test Lenovo ThinkPad T440p 20AN-006VGE](http://www.notebookcheck.com/Test-Lenovo-ThinkPad-T440p-20AN-006VGE-Notebook.107550.0.html)
+* [6] [forum.notebookreview.com – T440p first impressions](http://forum.notebookreview.com/lenovo/737159-t440p-first-impressions-69.html)
 
 
 ### Backlight bleeding
