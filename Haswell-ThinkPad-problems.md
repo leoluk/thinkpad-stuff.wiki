@@ -129,6 +129,14 @@ There is an updated firmware available for the docking stations [3] which resolv
 * [3] [Lenovo docking station firmware update ](http://support.lenovo.com/en_US/detail.page?DocID=HT081248)
 * [4] [Re: T540p/T440p+UltraDock+external display issues](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-T440p-UltraDock-external-display-issues/m-p/1436365#M92372)
 
+### Linux suspend-to-ram hangs
+
+Devices known to be affected: x240
+
+* [Can't resume ThinkPad from suspend](http://thread.gmane.org/gmane.linux.redhat.fedora.general/442049)
+* [Lenovo X240 (haswell) suspend-to-ram hangs on 3-14.0-rc2](http://thread.gmane.org/gmane.linux.kernel/1647382)
+
+
 ### Linux low audio quality 
 
 Devices known to be affected: all of them, as far as I know
