@@ -225,5 +225,6 @@ I haven't looked into these and do not agree with all of them, but these are som
 * [notebookchat.com – Test Lenovo ThinkPad T440p 20AN-006VGE Notebook](http://www.notebookchat.com/index.php?topic=44124.0)
 * [forum.notebookreview.com – T440p Owner's Thread](http://forum.notebookreview.com/lenovo/740742-t440p-owners-thread-9.html)
 
-There are some other build quality problems as well. The edge around the case is rather sharp and some users are reporting that it scratches their hand while typing. On my device, one of the two Wifi/Bluetooth antennas was not connected and it did not work correctly. I was able to connect them myself, but this is something which just shouldn't happen.
- 
+There are some other build quality problems as well. The edge around the case is rather sharp and some users are reporting that it scratches their hand while typing. However, one can easily fix this using a piece of plastic, slightly softer than the notebook material. A case prying tool is perfect for this. By grinding the tool <b>along</b> (in parallel to) the sharp edge, as to push the edge flat, the edge is sufficiently softened.
+
+On my device, one of the two Wifi/Bluetooth antennas was not connected and it did not work correctly. I was able to connect them myself, but this is something which just shouldn't happen.
