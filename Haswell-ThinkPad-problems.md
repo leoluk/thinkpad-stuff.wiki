@@ -113,8 +113,17 @@ Disabling/enabling the dedicated graphics using bbswitch/Bumblebee on a T440p wi
 
 Apparently, older BIOS revisions (up to and including 1.14) are not affected, so don't update for now!
 
-* [github.com – Memory/data corruption / crash on Lenovo T440p (GT 730M)](https://github.com/Bumblebee-Project/bbswitch/issues/78) (my own bug report with some additional research)
-* [bbs.archlinux.org – T440p 20AWS02A00 and (Arch)Linux compatibility](https://bbs.archlinux.org/viewtopic.php?id=172526 (scroll down))
+* [1] [github.com – Memory/data corruption / crash on Lenovo T440p (GT 730M)](https://github.com/Bumblebee-Project/bbswitch/issues/78) (my own bug report with some additional research)
+* [2] [bbs.archlinux.org – T440p 20AWS02A00 and (Arch)Linux compatibility](https://bbs.archlinux.org/viewtopic.php?id=172526 (scroll down))
+
+For reference (taken from [1]), assuming the acpi_call kernel module [3] is loaded (`sudo modprobe acpi_call`), this disables the nvidia card completely on a <b>T440p</b> (saves about 5.5W power on a T440p 20AWS02800):
+```bash
+echo "\_SB.PCI0.PEG.VID._DSM {0xF8,0xD8,0x86,0xA4,0xDA,0x0B,0x1B,0x47,0xA7,0x2B,0x60,0x42,0xA6,0xB5,0xBE,0xE0} 0x100 0x1A {0x1,0x0,0x0,0x3}" | sudo tee /proc/acpi/call
+echo "\_SB.PCI0.PEG.VID.GPOF" | sudo tee /proc/acpi/call
+```
+However, when bumblebee/bbswitch is installed, this causes issues when resuming, see [1], so do not install bumblebee/bbswitch when using the acpi_call method for disabling the card!
+
+* [3] [acpi_call kernel module source at github](https://github.com/mkottman/acpi_call/)
 
 ### Linux docking station display freeze
 
