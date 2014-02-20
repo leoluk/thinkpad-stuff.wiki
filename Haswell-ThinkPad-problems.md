@@ -138,6 +138,37 @@ There is an updated firmware available for the docking stations [3] which resolv
 * [3] [Lenovo docking station firmware update ](http://support.lenovo.com/en_US/detail.page?DocID=HT081248)
 * [4] [Re: T540p/T440p+UltraDock+external display issues](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T540p-T440p-UltraDock-external-display-issues/m-p/1436365#M92372)
 
+### Linux docking station audio compatibility
+
+The ALSA driver needs to reconfigure the pins on the dock manually. There is a whole patching file taking care of this [3], but currently that is only working for older models and docking stations. A way to work around this issue is to use ALSA early patching [2].
+
+The configuration used here works for a T440p with an UltraDock, but I am sure it works with the other compatible docks as well and I boldly assume that the config is valid for many more Haswell based Thinkpad models (please note your model if this works for you).
+
+The following works only if your kernel was compiled with "CONFIG_SND_HDA_PATCH_LOADER=y" and the place to put these files may differ for your distribution, I assume, but the following works for Ubuntu (version 13.10 at least).
+
+Create file `/etc/modprobe.d/hda-jack-reconfigure.conf`:
+``` bash
+# This file was inspired by the tool 'hdajackretask' from package alsa-tools-gui.
+# We need this to properly configure the Lenovo dock speaker jack to output sound and make the microphone working.
+options snd-hda-intel patch=hda-jack-reconfigure.fw,hda-jack-reconfigure.fw,hda-jack-reconfigure.fw,hda-jack-reconfigure.fw
+```
+
+Create file `/lib/firmware/hda-jack-reconfigure.fw`:
+``` inf
+[codec]
+0x10ec0292 0x17aa220e 0
+
+[pincfg]
+0x16 0x2121101f
+0x19 0x21a11030
+```
+
+The internal speakers mute when the jack is in use and the sound is output to the dock jack. When connecting a 4pin headset with microphone, the internal microphone is shut down and the input from the headset microphone is enabled. Same behavior as plugging a headset into the notebook's jack.
+
+ * [1] [ALSA devel mailing list](http://comments.gmane.org/gmane.linux.alsa.devel/116657)
+ * [2] [ALSA HD audio documentation](https://www.kernel.org/doc/Documentation/sound/alsa/HD-Audio.txt)
+ * [3] [realtek patching file at kernel.org](https://git.kernel.org/cgit/linux/kernel/git/tiwai/sound.git/tree/sound/pci/hda/patch_realtek.c)
+
 ### Linux suspend-to-ram hangs
 
 Devices known to be affected: x240
