@@ -31,7 +31,7 @@ In some cases, it even happens without docking station (I assume this is a unrel
 
 ### Fan noise/vibrations
 
-Devices known to be affected: T440p
+Devices known to be affected: T440p, x240
 
 There are many reports of rattling noises with the T440p. Not all devices are affected, but replacing the fan did not always fix the problem. Devices without Nvidia graphics card seem to be affected more often. Applying pressure to the case just above the F3-F5 buttons makes the noise disappear in some cases. 
 
@@ -40,6 +40,8 @@ The fan noise on the lowest level is still annoyingly loud on "good" devices. On
 The T540p is not affected by either problem and produces much less noise (it has a larger fan and heatsink assembly).
 
 User "Mark_Lenovo", administrator in the Lenovo community forums ([1] page 13), stated that "[...], we are releasing an updated fan design that will be quieter and will have a new FRU (service) part number." When these updated fans are available, is yet to be determined.
+
+Github user "aut0" thinkpad x240 is also very loud. BIOS update made it a little bit better.
 
 * [1] [forums.lenovo.com – T440p - fan terrible noisy](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-fan-terrible-noisy/td-p/1346473)
 * [2] [forums.lenovo.com – T440p poor build quality and very loud fans](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-poor-build-quality-and-very-loud-fans/td-p/1358613 )
@@ -51,7 +53,7 @@ User "Mark_Lenovo", administrator in the Lenovo community forums ([1] page 13), 
 
 ### Backlight bleeding
 
-Devices known to be affected: at least T440p and T540p, probably all models with IPS screen
+Devices known to be affected: at least T440p, T540p and x240, probably all models with IPS screen
 
 The problem is probably caused by manufacturing tolerances which result in pressure to the screen edges. The backlight bleeding is only visible on dark backgrounds and is more prominent with a bright backlight setting, which is why the problem seems to disappear after a OS is loaded. In my experience, it is still clearly visible after booting on a very dark screen, but is only a minor issue. The problem is much worse on some devices than on others.
 
@@ -71,7 +73,7 @@ It happened to me while installing the Intel chipset driver on Windows 8.1 and i
 
 ### Wireless driver problems
 
-Devices known to be affected: T440p, most likely all with AC7260 wireless
+Devices known to be affected: T440p and x240, most likely all with AC7260 wireless
 
 There is one report of performance problems with the Intel AC7260 wireless card on Windows. Multiple users are affected, but it seems to be related to 802.11n. Switching to 802.11g seems to be a workaround. The problem is not limited to ThinkPads and there might be a driver/firmware update in the future.
 
