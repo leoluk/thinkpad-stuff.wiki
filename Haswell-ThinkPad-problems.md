@@ -167,6 +167,13 @@ Create file `/lib/firmware/hda-jack-reconfigure.fw`:
 
 The internal speakers mute when the jack is in use and the sound is output to the dock jack. When connecting a 4pin headset with microphone, the internal microphone is shut down and the input from the headset microphone is enabled. Same behavior as plugging a headset into the notebook's jack.
 
+
+* The audio patch did not work on a W540 with openSuse 13.1.  The patch is loaded as shown in the dmesg output:
+```bash
+[    6.341090] ALSA hda_intel.c:3792 0000:00:03.0: Applying patch firmware 'hda-jack-reconfigure.fw'
+[    6.341359] ALSA hda_intel.c:3792 0000:00:1b.0: Applying patch firmware 'hda-jack-reconfigure.fw'
+```
+
  * [1] [ALSA devel mailing list](http://comments.gmane.org/gmane.linux.alsa.devel/116657)
  * [2] [ALSA HD audio documentation](https://www.kernel.org/doc/Documentation/sound/alsa/HD-Audio.txt)
  * [3] [realtek patching file at kernel.org](https://git.kernel.org/cgit/linux/kernel/git/tiwai/sound.git/tree/sound/pci/hda/patch_realtek.c)
