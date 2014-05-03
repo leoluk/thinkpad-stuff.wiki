@@ -183,6 +183,15 @@ The internal speakers mute when the jack is in use and the sound is output to th
 …
 ````
 
+* For a T440s you have to use the following:
+
+````inf
+[codec]
+0x10ec0292 0x17aa220c 0
+
+…
+````
+
  * [1] [ALSA devel mailing list](http://comments.gmane.org/gmane.linux.alsa.devel/116657)
  * [2] [ALSA HD audio documentation](https://www.kernel.org/doc/Documentation/sound/alsa/HD-Audio.txt)
  * [3] [realtek patching file at kernel.org](https://git.kernel.org/cgit/linux/kernel/git/tiwai/sound.git/tree/sound/pci/hda/patch_realtek.c)
