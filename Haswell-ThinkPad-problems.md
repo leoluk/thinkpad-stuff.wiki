@@ -161,8 +161,8 @@ Create file `/lib/firmware/hda-jack-reconfigure.fw`:
 0x10ec0292 0x17aa220e 0
 
 [pincfg]
-0x16 0x2121101f
-0x19 0x21a11030
+0x16 0x21211010
+0x19 0x21a11010
 ```
 
 The internal speakers mute when the jack is in use and the sound is output to the dock jack. When connecting a 4pin headset with microphone, the internal microphone is shut down and the input from the headset microphone is enabled. Same behavior as plugging a headset into the notebook's jack.
