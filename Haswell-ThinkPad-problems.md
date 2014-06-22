@@ -142,6 +142,8 @@ There is an updated firmware available for the docking stations [3] which resolv
 
 ### Linux docking station audio compatibility
 
+Devices known to be affected: T440p, T440s
+
 The ALSA driver needs to reconfigure the pins on the dock manually. There is a whole patching file taking care of this [3], but currently that is only working for older models and docking stations. A way to work around this issue is to use ALSA early patching [2].
 
 The configuration used here works for a T440p with an UltraDock, but I am sure it works with the other compatible docks as well and I boldly assume that the config is valid for many more Haswell based Thinkpad models (please note your model if this works for you).
