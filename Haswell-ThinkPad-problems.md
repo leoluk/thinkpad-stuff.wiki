@@ -148,7 +148,7 @@ The ALSA driver needs to reconfigure the pins on the dock manually. There is a w
 
 The configuration used here works for a T440p with an UltraDock, but I am sure it works with the other compatible docks as well and I boldly assume that the config is valid for many more Haswell based Thinkpad models (please note your model if this works for you).
 
-The following works only if your kernel was compiled with "CONFIG_SND_HDA_PATCH_LOADER=y" and the place to put these files may differ for your distribution, I assume, but the following works for Ubuntu (version 13.10 at least).
+The following works only if your kernel was compiled with "CONFIG_SND_HDA_PATCH_LOADER=y" and the place to put these files may differ for your distribution, I assume, but the following works for Ubuntu (version 13.10 and 14.04 at least).
 
 Create file `/etc/modprobe.d/hda-jack-reconfigure.conf`:
 ``` bash
