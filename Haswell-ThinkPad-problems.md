@@ -281,9 +281,14 @@ I haven't looked into these and do not agree with all of them, but these are som
 * No more ThinkLight.
 * Keyboard backlight is leaking.
 * UltraBay is no longer hotpluggable.
+* Sometimes pressing the trackpad all the way down is considered a right click. I'm guessing it's a faulty spring issue (@matzipan, S440)
+* No fingerprint scanner driver for linux yet (@matzipan, S440)
+* Keyboard backlight setting not restored at system start (sleep, reboot) (@matzipan, S440)
+* No HDD fall protection under linux (@matzipan, S440)
 
 * [notebookchat.com – Test Lenovo ThinkPad T440p 20AN-006VGE Notebook](http://www.notebookchat.com/index.php?topic=44124.0)
 * [forum.notebookreview.com – T440p Owner's Thread](http://forum.notebookreview.com/lenovo/740742-t440p-owners-thread-9.html)
+* [ubuntuforums.org - Ubuntu on Lenovo S440](http://ubuntuforums.org/showthread.php?t=2189531)
 
 There are some other build quality problems as well. The edge around the case is rather sharp and some users are reporting that it scratches their hand while typing. However, one can easily fix this using a piece of plastic, slightly softer than the notebook material. A case prying tool is perfect for this. By grinding the tool <b>along</b> (in parallel to) the sharp edge, as to push the edge flat, the edge is sufficiently softened.
 
