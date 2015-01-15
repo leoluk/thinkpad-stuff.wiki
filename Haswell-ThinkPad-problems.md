@@ -196,6 +196,8 @@ The internal speakers mute when the jack is in use and the sound is output to th
 
 * For a T440 you have to use the following:
 
+Update. The patch below is not necessary anymore if you are using the 3.18 kernel as it is already applied.
+
 ````inf
 [codec]
 0x10ec0292 0x17aa2212 0
