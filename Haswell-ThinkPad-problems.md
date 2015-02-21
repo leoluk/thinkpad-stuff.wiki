@@ -296,6 +296,7 @@ I haven't looked into these and do not agree with all of them, but these are som
 * No fingerprint scanner driver for linux yet (@matzipan, S440)
 * Keyboard backlight setting not restored at system start (sleep, reboot) (@matzipan, S440)
 * No HDD fall protection under linux (@matzipan, S440)
+* Cooling fan's ball bearing makes audible buzzing sound when computer is not oriented in a horizontal plane. The problem persists after having got replaced the fan FRU twice (@2ion, X240, type 20AMS4SM00)
 
 * [notebookchat.com – Test Lenovo ThinkPad T440p 20AN-006VGE Notebook](http://www.notebookchat.com/index.php?topic=44124.0)
 * [forum.notebookreview.com – T440p Owner's Thread](http://forum.notebookreview.com/lenovo/740742-t440p-owners-thread-9.html)
