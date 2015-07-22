@@ -41,7 +41,7 @@ The T540p is not affected by either problem and produces much less noise (it has
 
 User "Mark_Lenovo", administrator in the Lenovo community forums ([1] page 13), stated that "[...], we are releasing an updated fan design that will be quieter and will have a new FRU (service) part number." When these updated fans are available, is yet to be determined.
 
-Github user "aut0" thinkpad x240 is also very loud. BIOS update made it a little bit better.
+Github user "aut0"'s thinkpad x240 is also very loud. BIOS update made it a little bit better.
 
 * [1] [forums.lenovo.com – T440p - fan terrible noisy](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-fan-terrible-noisy/td-p/1346473)
 * [2] [forums.lenovo.com – T440p poor build quality and very loud fans](http://forums.lenovo.com/t5/T400-T500-and-newer-T-series/T440p-poor-build-quality-and-very-loud-fans/td-p/1358613 )
@@ -50,6 +50,8 @@ Github user "aut0" thinkpad x240 is also very loud. BIOS update made it a little
 * [5] [notebookcheck.com – Test Lenovo ThinkPad T440p 20AN-006VGE](http://www.notebookcheck.com/Test-Lenovo-ThinkPad-T440p-20AN-006VGE-Notebook.107550.0.html)
 * [6] [forum.notebookreview.com – T440p first impressions](http://forum.notebookreview.com/lenovo/737159-t440p-first-impressions-69.html)
 
+### High-res display issues on x240 ###
+There is a ghosting problem with some x240 fhd displays. This seems to be a quality problem. Github user "aut0"'s x240 is on the third screen now. One had ghosting, one had a bright spot after ~1 year.
 
 ### Backlight bleeding
 
