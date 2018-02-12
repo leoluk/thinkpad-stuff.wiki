@@ -241,7 +241,7 @@ Devices known to be affected: T440p, maybe T540p and W540p
 
 These are going to be resolved sooner or later.
 
- * `tp_smapi` no longer working (battery charging control)
+ * `tp_smapi` no longer working (battery charging control). Battery charging can still be controlled via the `acpi_call` kernel module and custom ACPI calls. `tlp` ships built-in support for this configuration.
  * backlight hotkeys not working as expected, can be fixed by adding `acpi_osi="!Windows 2012"` to the boot parameters
  
 ## Minor problems / annoyances
